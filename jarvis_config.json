@@ -1,0 +1,92 @@
+{
+  "jarvis_name": "JARVIS",
+  "startup_message": "Good afternoon, sir. All systems are online.",
+  "default_profile": "code",
+  "snap_profile": "research",
+  "triggers": {
+    "snap": {
+      "enabled": true,
+      "threshold": 0.65,
+      "cooldown_ms": 2000,
+      "duration": 0.12,
+      "device": null
+    },
+    "voice": {
+      "enabled": true,
+      "wake_word": "hey jarvis",
+      "engine": "vosk",
+      "language": "en-us",
+      "model_path": "%LOCALAPPDATA%\\jarvis\\vosk-model"
+    },
+    "hotkey": {
+      "enabled": true,
+      "key_combo": "ctrl+alt+j"
+    }
+  },
+  "tts": {
+    "engine": "pyttsx3",
+    "rate": 165,
+    "volume": 0.95,
+    "voice_index": 0
+  },
+  "display": {
+    "monitor": 0,
+    "taskbar_height": 48
+  },
+  "workspace_profiles": {
+    "code": {
+      "launch_message": "Loading your code workspace, sir.",
+      "voice_triggers": ["code", "coding", "development", "dev workspace"],
+      "layout": [
+        {
+          "app": "%PROGRAMFILES%\\Google\\Chrome\\Application\\chrome.exe",
+          "title": "Chrome",
+          "position": "left",
+          "size": "33%"
+        },
+        {
+          "app": "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe",
+          "title": "VS Code",
+          "position": "center",
+          "size": "34%"
+        },
+        {
+          "app": "wt.exe",
+          "title": "Terminal",
+          "position": "right",
+          "size": "33%"
+        }
+      ]
+    },
+    "research": {
+      "launch_message": "Entering research mode, sir.",
+      "voice_triggers": ["research", "browse", "reading", "research mode"],
+      "layout": [
+        {
+          "app": "%PROGRAMFILES%\\Google\\Chrome\\Application\\chrome.exe",
+          "title": "Chrome",
+          "position": "left",
+          "size": "65%"
+        },
+        {
+          "app": "notepad.exe",
+          "title": "Notepad",
+          "position": "right",
+          "size": "35%"
+        }
+      ]
+    },
+    "focus": {
+      "launch_message": "Distractions eliminated. You're in focus mode, sir.",
+      "voice_triggers": ["focus", "deep work", "concentrate", "focus mode"],
+      "layout": [
+        {
+          "app": "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe",
+          "title": "VS Code",
+          "position": "fullscreen",
+          "size": "100%"
+        }
+      ]
+    }
+  }
+}
